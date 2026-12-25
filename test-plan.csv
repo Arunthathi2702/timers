@@ -1,0 +1,12 @@
+
+CaseID,TestCase,BeforeFix_360,BeforeFix_1024,BeforeFix_Notes,AfterFix_360,AfterFix_1024,AfterFix_Notes
+TC01,Initial timer display,Pending,Pending,Run test,Pending,Pending,Run test
+TC02,Start timer,Pending,Pending,Run test,Pending,Pending,Run test
+TC03,Pause timer,Pending,Pending,Run test,Pending,Pending,Run test
+TC04,Reset timer,Pending,Pending,Run test,Pending,Pending,Run test
+TC05,Switch timer modes,Pending,Pending,Run test,Pending,Pending,Run test
+TC06,Timer completion,Pending,Pending,Run test,Pending,Pending,Run test
+TC07,Add task,Pending,Pending,Run test,Pending,Pending,Run test
+TC08,Empty task validation,Pending,Pending,Run test,Pending,Pending,Run test
+TC09,Complete and delete task,Pending,Pending,Run test,Pending,Pending,Run test
+TC10,Responsive layout,Pending,Pending,Run test,Pending,Pending,Run test

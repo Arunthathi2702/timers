@@ -1,0 +1,301 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: #100d20;
+    color: white;
+    padding: 25px 16px;
+}
+
+.app {
+    max-width: 850px;
+    margin: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #c5a5ff;
+}
+
+.version {
+    background: #29213f;
+    color: #c5a5ff;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.welcome {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.tag {
+    color: #b38aff;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.welcome h1 {
+    font-size: clamp(38px, 8vw, 58px);
+    margin: 15px 0;
+    line-height: 1.1;
+}
+
+.welcome h1 span {
+    color: #bb96ff;
+}
+
+.subtitle, .task-card p {
+    color: #aaa2bd;
+}
+
+.timer-card, .task-card {
+    background: linear-gradient(145deg, #241c39, #191429);
+    border: 1px solid #403057;
+    border-radius: 25px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.mode-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+.mode {
+    background: #302644;
+    color: #c6bbd9;
+    padding: 11px 17px;
+    border-radius: 20px;
+}
+
+.mode.active {
+    background: #9870e9;
+    color: white;
+}
+
+.timer-circle {
+    width: min(260px, 75vw);
+    aspect-ratio: 1;
+    position: relative;
+    margin: 30px auto;
+}
+
+.timer-circle svg {
+    width: 100%;
+    transform: rotate(-90deg);
+}
+
+.track, .progress {
+    fill: none;
+    stroke-width: 9;
+}
+
+.track {
+    stroke: #3b304e;
+}
+
+.progress {
+    stroke: #b48aff;
+    stroke-linecap: round;
+    stroke-dasharray: 660;
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset .3s;
+}
+
+.timer-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#timer {
+    font-size: clamp(42px, 10vw, 58px);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer-content small {
+    color: #b9a7d5;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+}
+
+.start-btn {
+    background: linear-gradient(100deg, #a477ef, #7651d6);
+    color: white;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.secondary {
+    background: #382b4e;
+    color: white;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+#status {
+    color: #b9a7d5;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.task-card {
+    text-align: left;
+}
+
+.task-card h2 {
+    margin-bottom: 8px;
+}
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.task-input input {
+    min-width: 0;
+    flex: 1;
+    padding: 14px;
+    background: #100d20;
+    color: white;
+    border: 1px solid #51406b;
+    border-radius: 12px;
+    outline: none;
+}
+
+#save-task {
+    padding: 0 22px;
+    background: #9870e9;
+    color: white;
+    border-radius: 12px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-top: 10px;
+    background: #302644;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.task-item span {
+    flex: 1;
+}
+
+.task-item.done span {
+    text-decoration: line-through;
+    opacity: .5;
+}
+
+.delete-task {
+    background: transparent;
+    color: #ff9caa;
+    font-size: 18px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.stats div {
+    text-align: center;
+    padding: 22px;
+    background: #241c39;
+    border: 1px solid #403057;
+    border-radius: 18px;
+}
+
+.stats span {
+    font-size: 25px;
+}
+
+.stats h2 {
+    color: #c5a5ff;
+    margin: 8px;
+}
+
+.stats p {
+    color: #aaa2bd;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    color: #8e829f;
+    padding: 30px 0;
+}
+
+button:focus-visible, input:focus-visible {
+    outline: 2px solid #d4baff;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    .timer-card, .task-card {
+        padding: 20px 14px;
+    }
+
+    .mode {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .start-btn {
+        padding: 14px 22px;
+    }
+}

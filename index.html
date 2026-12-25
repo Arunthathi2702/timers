@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow - Focus Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header>
+            <div class="logo">✦ FocusFlow</div>
+            <div class="version">v1.0.1</div>
+        </header>
+
+        <main>
+            <section class="welcome">
+                <p class="tag">YOUR PRODUCTIVITY SPACE</p>
+                <h1>Make today<br><span>count.</span></h1>
+                <p class="subtitle">One task at a time. One step closer.</p>
+            </section>
+
+            <section class="timer-card">
+                <div class="mode-tabs">
+                    <button class="mode active" data-time="25">Focus</button>
+                    <button class="mode" data-time="5">Short Break</button>
+                    <button class="mode" data-time="15">Long Break</button>
+                </div>
+
+                <div class="timer-circle">
+                    <svg viewBox="0 0 240 240">
+                        <circle class="track" cx="120" cy="120" r="105"/>
+                        <circle class="progress" cx="120" cy="120" r="105"
+                        id="progress"/>
+                    </svg>
+                    <div class="timer-content">
+                        <span id="timer">25:00</span>
+                        <small id="timer-label">TIME TO FOCUS</small>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="reset" class="secondary">↻</button>
+                    <button id="start" class="start-btn">▶ Start Focus</button>
+                    <button id="skip" class="secondary">»</button>
+                </div>
+
+                <p id="status">Ready when you are ✨</p>
+            </section>
+
+            <section class="task-card">
+                <h2>Today's Focus</h2>
+                <p>What would you like to accomplish?</p>
+                <div class="task-input">
+                    <input id="task" type="text"
+                    placeholder="Enter your task..." maxlength="100">
+                    <button id="save-task">Add</button>
+                </div>
+                <div id="task-list"></div>
+            </section>
+
+            <section class="stats">
+                <div>
+                    <span>🍅</span>
+                    <h2 id="sessions">0</h2>
+                    <p>Sessions</p>
+                </div>
+                <div>
+                    <span>⏱</span>
+                    <h2 id="minutes">0</h2>
+                    <p>Minutes focused</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>Made for better days ✦ FocusFlow</footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
